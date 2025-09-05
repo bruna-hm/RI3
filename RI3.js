@@ -17,13 +17,6 @@ class Cliente {
     nomeLow() {
         return this.nome.toLowerCase()
     }
-
-    enderecoUp() {
-        return this.endereco.toUpperCase()
-    }
-    enderecoLow() {
-        return this.endereco.toLowerCase()
-    }
 }
 
 class Telefone {
@@ -40,7 +33,6 @@ class Endereco{
         this.rua = rua
         this.numero = numero
     }
-
     estadoUp() {
         return this.estado.toUpperCase()
     }
@@ -87,13 +79,6 @@ class Empresa {
         }
         return empresaTxt
     }
-
-    enderecoUp() {
-        return this.endereco.toUpperCase()
-    }
-    enderecoLow() {
-        return this.endereco.toLowerCase()
-    }
     nomeFantasiaUp() {
         return this.nomeFantasia.toUpperCase()
     }
@@ -106,12 +91,7 @@ class Empresa {
     razaoSocialLow() {
         return this.razaoSocial.toLowerCase()
     }
-    clientesUp() {
-        return this.clientes.toUpperCase()
-    }
-    clientesLow() {
-        return this.clientes.toLowerCase()
-    }
+
 }
 
 telEmp1 = new Telefone(12, 998887766)
